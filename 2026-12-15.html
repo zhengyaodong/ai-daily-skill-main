@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Daily · 2026年12月15日 星期二</title>
     <meta name="description" content="每日 AI 前沿资讯，智能分类，快速掌握核心动态">
-    <meta name="keywords" content="OpenAI, GitHub Copilot, Skydive, AI Agent, Gemini Agent, 英伟达, Diffusers.js, Ash, Phonon, WhatsApp, AI, 人工智能, 机器学习, 深度学习, 资讯, 日报">
+    <meta name="keywords" content="AI Agent, Gemini Decision 2, OpenAI Skydive, GitHub Copilot, Gemini Agent, Diffusers.js, Codex, Nvidia, 英国 CMA, Perplexity, AI, 人工智能, 机器学习, 深度学习, 资讯, 日报">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body data-theme="blue">
@@ -24,11 +24,11 @@
             <section class="summary-card">
                 <h2 class="section-title">📌 今日核心摘要</h2>
                 <ul class="summary-list">
-                <li class="summary-item">OpenAI 发布 Skydive，让 ChatGPT 实时查看并操作 Mac；免费 Gemini Agent 也开始陆续上线，桌面与跨端 Agent 竞争升温。</li>
-                <li class="summary-item">GitHub 升级 Copilot 云端执行、Agent Merge 与 PR Artifacts，覆盖测试、评审证据和合并修复，Agent 更深入软件交付流程。</li>
-                <li class="summary-item">英伟达被报道暂停多款 AI 芯片对华出货，英国 CMA 要求 WhatsApp 在调查期间允许竞争对手 Agent 接入，供应链与平台准入同时承压。</li>
-                <li class="summary-item">Ash 在 8GB Jetson 上运行仿真习得的机械臂技能；Diffusers.js 与 Phonon 分别推进浏览器本地生成和轻量 TTS 开源。</li>
-                <li class="summary-item">新预印本分别研究高分 LLM 的基准依赖、多语言语音识别与表格基础模型适配，为评测和领域落地提供新证据。</li>
+                <li class="summary-item">AI Agent 加速走向“动手执行”：OpenAI Skydive 实时操控 Mac，Copilot 支持云端运行调试，免费 Gemini Agent 开始跨平台推送。</li>
+                <li class="summary-item">DeepMind 发布前沿决策模型 Gemini Decision 2；材料未披露技术细节，但其定位显示决策能力正成为模型竞争的新方向。</li>
+                <li class="summary-item">AI 编程进入自动审查与合并阶段：Meesho 让 AI 放行低风险 PR，GitHub 以 Agent Merge 和 PR Artifacts 完善修复与验证流程。</li>
+                <li class="summary-item">外部约束同步升温：英伟达被报道暂停部分 AI 芯片对华发货，英国 CMA 则要求 WhatsApp 在调查期间允许第三方 Agent 接入。</li>
+                <li class="summary-item">本地与端侧 AI 持续下沉：Diffusers.js 支持浏览器生成图像、视频和音乐，Phonon 开源微型语音模型，Ash 在 8GB Jetson 驱动机械臂。</li>
                 </ul>
             </section>
 
@@ -37,18 +37,28 @@
                 <div class="category-header">
                     <span class="category-icon">🤖</span>
                     <h2 class="category-title">模型发布</h2>
-                    <span class="category-count">1</span>
+                    <span class="category-count">2</span>
                 </div>
                 <div class="news-grid">
 
                 <article class="news-card">
                     <div class="news-card-header">
-                        <h3 class="news-title">Phonon 开源三款 12–22MB 的微型 TTS 模型</h3>
+                        <h3 class="news-title">DeepMind 发布前沿决策模型 Gemini Decision 2</h3>
+                        <a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/" class="item-link" target="_blank" rel="noopener">详情</a>
+                    </div>
+                    <p class="news-summary"><small>deepmind.google · 2026-12-15</small></p>
+                    <p class="news-summary">DeepMind 将 Gemini Decision 2 定位为“前沿决策模型”。材料未披露架构、评测或开放细节，暂不宜推断性能；其发布使决策模型成为当日模型动态的重点。</p>
+                    <div class="item-tags"><span class="tag">#Google DeepMind</span> <span class="tag">#Gemini Decision 2</span> <span class="tag">#决策模型</span></div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-card-header">
+                        <h3 class="news-title">Phonon 开源三款 12–22MB 微型 TTS 模型</h3>
                         <a href="https://huggingface.co/blog/phonon-small" class="item-link" target="_blank" rel="noopener">详情</a>
                     </div>
                     <p class="news-summary"><small>huggingface.co · 2026-12-15</small></p>
-                    <p class="news-summary">Phonon 开源三款文本转语音模型，体积从 12MB 到 22MB，为资源受限环境中的语音合成提供轻量选择；原始材料未披露音质与性能指标。</p>
-                    <div class="item-tags"><span class="tag">#Phonon</span> <span class="tag">#TTS</span> <span class="tag">#开源</span> <span class="tag">#轻量模型</span></div>
+                    <p class="news-summary">三款文本转语音模型体积仅 12MB 至 22MB，并予开源。小体积有利于端侧和受限设备部署，但材料未提供音质、语言覆盖或许可证细节。</p>
+                    <div class="item-tags"><span class="tag">#Phonon</span> <span class="tag">#TTS</span> <span class="tag">#开源模型</span> <span class="tag">#端侧AI</span></div>
                 </article>
 
                 </div>
@@ -58,58 +68,38 @@
                 <div class="category-header">
                     <span class="category-icon">💼</span>
                     <h2 class="category-title">产品动态</h2>
-                    <span class="category-count">5</span>
+                    <span class="category-count">3</span>
                 </div>
                 <div class="news-grid">
 
                 <article class="news-card">
                     <div class="news-card-header">
-                        <h3 class="news-title">OpenAI 推出 Skydive，ChatGPT 可实时操控 Mac</h3>
+                        <h3 class="news-title">OpenAI 推出 Skydive：实时查看并操作 Mac</h3>
                         <a href="https://openai.com/index/meet-skydive" class="item-link" target="_blank" rel="noopener">详情</a>
                     </div>
                     <p class="news-summary"><small>openai.com · 2026-12-15</small></p>
-                    <p class="news-summary">Skydive 让 ChatGPT 实时查看并操作用户 Mac，支持打字或语音指令，并允许用户在工作中持续引导，将任务执行能力延伸到实时桌面操作。</p>
-                    <div class="item-tags"><span class="tag">#OpenAI</span> <span class="tag">#ChatGPT</span> <span class="tag">#Skydive</span> <span class="tag">#macOS</span></div>
+                    <p class="news-summary">Skydive 让 ChatGPT 实时查看和操作 Mac，用户可用文字或语音下指令，并在执行过程中介入引导，将计算机使用推进到可持续监督的人机协同。</p>
+                    <div class="item-tags"><span class="tag">#OpenAI</span> <span class="tag">#Skydive</span> <span class="tag">#ChatGPT</span> <span class="tag">#Computer Use</span></div>
                 </article>
 
                 <article class="news-card">
                     <div class="news-card-header">
-                        <h3 class="news-title">免费 Gemini Agent 开始在 Gemini 应用陆续上线</h3>
+                        <h3 class="news-title">免费 Gemini Agent 开始在 Gemini 应用跨平台推送</h3>
                         <a href="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/" class="item-link" target="_blank" rel="noopener">详情</a>
                     </div>
                     <p class="news-summary"><small>arstechnica.com · 2026-12-15</small></p>
-                    <p class="news-summary">Gemini Agent 采用单一连续对话，贯通移动端、网页、macOS 和 Windows；免费版陆续推出降低了使用门槛，也凸显跨设备连续体验的竞争。</p>
+                    <p class="news-summary">Gemini Agent 以单一连续对话贯通移动端、网页、macOS 和 Windows，并免费陆续开放；相关报道显示首批覆盖美国、加拿大、澳大利亚和韩国。</p>
                     <div class="item-tags"><span class="tag">#Google</span> <span class="tag">#Gemini Agent</span> <span class="tag">#跨平台</span> <span class="tag">#AI Agent</span></div>
                 </article>
 
                 <article class="news-card">
                     <div class="news-card-header">
-                        <h3 class="news-title">Meesho 用 Codex 自动放行低风险 PR</h3>
-                        <a href="https://openai.com/business/customer-stories/meesho-code-review-codex" class="item-link" target="_blank" rel="noopener">详情</a>
+                        <h3 class="news-title">OpenAI：企业 AI 使用量 2026 年翻倍，Agent 向各行业扩散</h3>
+                        <a href="https://openai.com/index/enterprise-ai-in-2027" class="item-link" target="_blank" rel="noopener">详情</a>
                     </div>
                     <p class="news-summary"><small>openai.com · 2026-12-15</small></p>
-                    <p class="news-summary">Meesho 基于 GPT-6.1 Sol 与 Codex SDK 构建代码评审系统，检查已证实的 bug、放行低风险 PR，并将高风险变更交给人审，展示分级自动化实践。</p>
-                    <div class="item-tags"><span class="tag">#Meesho</span> <span class="tag">#OpenAI</span> <span class="tag">#Codex</span> <span class="tag">#GPT-6.1 Sol</span></div>
-                </article>
-
-                <article class="news-card">
-                    <div class="news-card-header">
-                        <h3 class="news-title">GitHub Copilot 云端会话支持 Computer Use</h3>
-                        <a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/" class="item-link" target="_blank" rel="noopener">详情</a>
-                    </div>
-                    <p class="news-summary"><small>blog.github.com · 2026-12-15</small></p>
-                    <p class="news-summary">用户可让 Copilot 在云端运行、测试和调试应用，无需在本机搭建环境；该能力把编码 Agent 与可执行环境结合，缩短从代码修改到验证的路径。</p>
-                    <div class="item-tags"><span class="tag">#GitHub</span> <span class="tag">#Copilot</span> <span class="tag">#Computer Use</span> <span class="tag">#云端开发</span></div>
-                </article>
-
-                <article class="news-card">
-                    <div class="news-card-header">
-                        <h3 class="news-title">云端 Agent Merge 增加评审修复并简化规模化启用</h3>
-                        <a href="https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/" class="item-link" target="_blank" rel="noopener">详情</a>
-                    </div>
-                    <p class="news-summary"><small>blog.github.com · 2026-12-15</small></p>
-                    <p class="news-summary">Agent Merge 会持续查看 PR，自动修复阻碍合并的问题，并在云端提供更易大规模启用的流程，把 Copilot 的作用推进到合并环节。</p>
-                    <div class="item-tags"><span class="tag">#GitHub</span> <span class="tag">#Agent Merge</span> <span class="tag">#Copilot</span> <span class="tag">#Pull Request</span></div>
+                    <p class="news-summary">OpenAI 的企业报告称，2026 年企业 AI 使用量增长一倍以上，Agent 正跨行业扩散，企业间差距也在扩大。数据来自厂商报告，仍需结合样本口径解读。</p>
+                    <div class="item-tags"><span class="tag">#OpenAI</span> <span class="tag">#企业AI</span> <span class="tag">#AI Agent</span> <span class="tag">#行业采用</span></div>
                 </article>
 
                 </div>
@@ -119,38 +109,28 @@
                 <div class="category-header">
                     <span class="category-icon">📚</span>
                     <h2 class="category-title">研究论文</h2>
-                    <span class="category-count">3</span>
+                    <span class="category-count">2</span>
                 </div>
                 <div class="news-grid">
 
                 <article class="news-card">
                     <div class="news-card-header">
-                        <h3 class="news-title">预印本：顶尖 LLM 的基准依赖可能塌缩</h3>
-                        <a href="https://arxiv.org/abs/2612.19047" class="item-link" target="_blank" rel="noopener">详情</a>
+                        <h3 class="news-title">Ash 以仿真技能在 8GB Jetson 上驱动真实机械臂</h3>
+                        <a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm" class="item-link" target="_blank" rel="noopener">详情</a>
                     </div>
-                    <p class="news-summary"><small>arXiv 预印本 · 2026-12-15</small></p>
-                    <p class="news-summary">该 arXiv 预印本以 copula 建模分析 Open LLM Leaderboard 的 4,497 个模型记录，指出高分模型的基准依赖会塌缩，说明仅靠 Spearman 相关性判断基准冗余可能不足。</p>
-                    <div class="item-tags"><span class="tag">#arXiv</span> <span class="tag">#LLM评测</span> <span class="tag">#Copula</span> <span class="tag">#Benchmark</span></div>
+                    <p class="news-summary"><small>huggingface.co · 2026-12-15</small></p>
+                    <p class="news-summary">Ash 将仿真中学到的技能迁移到真实机器人手臂，并在 8GB Jetson 上运行，展示低成本边缘硬件承载机器人策略的可能，也体现仿真到现实的落地方向。</p>
+                    <div class="item-tags"><span class="tag">#Ash</span> <span class="tag">#Jetson</span> <span class="tag">#机器人</span> <span class="tag">#Sim2Real</span></div>
                 </article>
 
                 <article class="news-card">
                     <div class="news-card-header">
-                        <h3 class="news-title">IBM Research 探索稳健、领域适配的表格基础模型</h3>
+                        <h3 class="news-title">IBM Research 探索稳健且可领域适配的表格基础模型</h3>
                         <a href="https://huggingface.co/blog/ibm-research/rad-tfm" class="item-link" target="_blank" rel="noopener">详情</a>
                     </div>
                     <p class="news-summary"><small>huggingface.co · 2026-12-15</small></p>
-                    <p class="news-summary">IBM Research 介绍 RAD-TFM，研究重点是表格基础模型的稳健性与领域适配能力；材料未给出数据、指标或开源范围，暂宜视为技术路线介绍。</p>
+                    <p class="news-summary">IBM Research 的 RAD-TFM 聚焦表格基础模型的稳健性与领域适配，面向企业常见的结构化数据场景；材料未列出具体数据集和基准结果，效果仍待核验。</p>
                     <div class="item-tags"><span class="tag">#IBM Research</span> <span class="tag">#RAD-TFM</span> <span class="tag">#表格基础模型</span> <span class="tag">#领域适配</span></div>
-                </article>
-
-                <article class="news-card">
-                    <div class="news-card-header">
-                        <h3 class="news-title">HOJO-ASR 技术报告面向多语言、多方言语音识别</h3>
-                        <a href="https://arxiv.org/abs/2612.19049" class="item-link" target="_blank" rel="noopener">详情</a>
-                    </div>
-                    <p class="news-summary"><small>arXiv 预印本 · 2026-12-15</small></p>
-                    <p class="news-summary">这篇 arXiv 预印本提出 Hojo-ASR 模型家族，面向复杂声学环境、频繁语言切换和非标准发音等现实识别难题，并包含以英语为中心的 Hojo-ASR-V1。</p>
-                    <div class="item-tags"><span class="tag">#arXiv</span> <span class="tag">#Hojo-ASR</span> <span class="tag">#语音识别</span> <span class="tag">#多语言</span></div>
                 </article>
 
                 </div>
@@ -160,38 +140,58 @@
                 <div class="category-header">
                     <span class="category-icon">🛠️</span>
                     <h2 class="category-title">工具框架</h2>
-                    <span class="category-count">3</span>
+                    <span class="category-count">5</span>
                 </div>
                 <div class="news-grid">
 
                 <article class="news-card">
                     <div class="news-card-header">
-                        <h3 class="news-title">Diffusers.js：在浏览器本地生成图像、视频和音乐</h3>
+                        <h3 class="news-title">GitHub Copilot 云端会话支持 Computer Use</h3>
+                        <a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/" class="item-link" target="_blank" rel="noopener">详情</a>
+                    </div>
+                    <p class="news-summary"><small>blog.github.com · 2026-12-15</small></p>
+                    <p class="news-summary">用户可让 Copilot 在云端运行、测试和调试应用，无需先在本机搭建环境。它把编码 Agent 的工作范围从生成补丁扩展到实际执行与验证。</p>
+                    <div class="item-tags"><span class="tag">#GitHub</span> <span class="tag">#Copilot</span> <span class="tag">#Computer Use</span> <span class="tag">#云端开发</span></div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-card-header">
+                        <h3 class="news-title">Diffusers.js 让浏览器本地生成图像、视频和音乐</h3>
                         <a href="https://huggingface.co/blog/diffusersjs" class="item-link" target="_blank" rel="noopener">详情</a>
                     </div>
                     <p class="news-summary"><small>huggingface.co · 2026-12-15</small></p>
-                    <p class="news-summary">Diffusers.js 将图像、视频与音乐生成带到浏览器本地运行，减少生成流程对云端服务的依赖；实际可用模型、性能与硬件要求仍需结合项目文档判断。</p>
-                    <div class="item-tags"><span class="tag">#Hugging Face</span> <span class="tag">#Diffusers.js</span> <span class="tag">#本地生成</span> <span class="tag">#浏览器</span></div>
+                    <p class="news-summary">Diffusers.js 将多模态生成带到浏览器本地，覆盖图像、视频和音乐，减少云端依赖并便于交互式创作；材料未说明具体模型、性能和浏览器要求。</p>
+                    <div class="item-tags"><span class="tag">#Hugging Face</span> <span class="tag">#Diffusers.js</span> <span class="tag">#本地生成</span> <span class="tag">#多模态</span></div>
                 </article>
 
                 <article class="news-card">
                     <div class="news-card-header">
-                        <h3 class="news-title">Ash 用 8GB Jetson 驱动真实机械臂</h3>
-                        <a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm" class="item-link" target="_blank" rel="noopener">详情</a>
+                        <h3 class="news-title">Meesho 用 Codex 自动放行低风险 Pull Request</h3>
+                        <a href="https://openai.com/business/customer-stories/meesho-code-review-codex" class="item-link" target="_blank" rel="noopener">详情</a>
                     </div>
-                    <p class="news-summary"><small>huggingface.co · 2026-12-15</small></p>
-                    <p class="news-summary">Ash 将仿真中学到的技能用于真实机械臂，并可在 8GB Jetson 上运行，展示小算力边缘设备承载机器人策略与 sim-to-real 迁移的可能性。</p>
-                    <div class="item-tags"><span class="tag">#Ash</span> <span class="tag">#Jetson</span> <span class="tag">#机器人</span> <span class="tag">#Sim-to-Real</span></div>
+                    <p class="news-summary"><small>openai.com · 2026-12-15</small></p>
+                    <p class="news-summary">Meesho 基于 GPT-6.1 Sol 与 Codex SDK 构建代码审查系统：检查已证实的 bug，放行低风险改动，并将高风险变更标记给人工，体现风险分层实践。</p>
+                    <div class="item-tags"><span class="tag">#Meesho</span> <span class="tag">#OpenAI</span> <span class="tag">#GPT-6.1 Sol</span> <span class="tag">#Codex SDK</span></div>
                 </article>
 
                 <article class="news-card">
                     <div class="news-card-header">
-                        <h3 class="news-title">GitHub PR Artifacts 开启公开预览</h3>
+                        <h3 class="news-title">GitHub Agent Merge 云端增强审查修复与规模化部署</h3>
+                        <a href="https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/" class="item-link" target="_blank" rel="noopener">详情</a>
+                    </div>
+                    <p class="news-summary"><small>blog.github.com · 2026-12-15</small></p>
+                    <p class="news-summary">Agent Merge 会持续关注 PR，自动修复阻碍合并的问题；此次云端版本补充审查修复并简化大规模启用，让编码 Agent 进一步介入合并前流程。</p>
+                    <div class="item-tags"><span class="tag">#GitHub</span> <span class="tag">#Agent Merge</span> <span class="tag">#Copilot</span> <span class="tag">#自动修复</span></div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-card-header">
+                        <h3 class="news-title">GitHub Pull Request Artifacts 进入公开预览</h3>
                         <a href="https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/" class="item-link" target="_blank" rel="noopener">详情</a>
                     </div>
                     <p class="news-summary"><small>blog.github.com · 2026-12-15</small></p>
-                    <p class="news-summary">PR 新增 Artifacts 标签页，让人、应用和 Agent 集中附加分析、演示及其他交互式变更证据，为代码评审补充 diff 与文字评论之外的验证材料。</p>
-                    <div class="item-tags"><span class="tag">#GitHub</span> <span class="tag">#Pull Request</span> <span class="tag">#Artifacts</span> <span class="tag">#代码评审</span></div>
+                    <p class="news-summary">PR 新增 Artifacts 标签页，供开发者、应用和 Agent 附加分析、演示等交互式证据，为代码改动提供统一验证材料入口，便于人类与 Agent 协同审查。</p>
+                    <div class="item-tags"><span class="tag">#GitHub</span> <span class="tag">#Pull Request</span> <span class="tag">#Artifacts</span> <span class="tag">#Agent协作</span></div>
                 </article>
 
                 </div>
@@ -207,12 +207,12 @@
 
                 <article class="news-card">
                     <div class="news-card-header">
-                        <h3 class="news-title">Freebuff 融资 1500 万美元，押注广告支持免费 AI 工具</h3>
-                        <a href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/" class="item-link" target="_blank" rel="noopener">详情</a>
+                        <h3 class="news-title">Perplexity 以 350 亿美元估值融资，英伟达参与</h3>
+                        <a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" class="item-link" target="_blank" rel="noopener">详情</a>
                     </div>
                     <p class="news-summary"><small>techcrunch.com · 2026-12-15</small></p>
-                    <p class="news-summary">YC 支持的 Freebuff 宣布融资 1500 万美元，称已有 100 万用户和 750 万美元年化收入运行率，试图以广告收入覆盖免费 AI 工具成本。</p>
-                    <div class="item-tags"><span class="tag">#Freebuff</span> <span class="tag">#Y Combinator</span> <span class="tag">#融资</span> <span class="tag">#广告模式</span></div>
+                    <p class="news-summary">12 月 14 日报道，Perplexity 完成新一轮融资，估值达 350 亿美元，英伟达参与；TechCrunch 将其归因于企业 AI 转型见效。材料未披露融资额与完整条款。</p>
+                    <div class="item-tags"><span class="tag">#Perplexity</span> <span class="tag">#Nvidia</span> <span class="tag">#融资</span> <span class="tag">#企业AI</span></div>
                 </article>
 
                 </div>
@@ -228,21 +228,21 @@
 
                 <article class="news-card">
                     <div class="news-card-header">
-                        <h3 class="news-title">英伟达被报道暂停多款 AI 芯片对华出货</h3>
+                        <h3 class="news-title">英伟达被报道暂停多款 AI 芯片对华发货</h3>
                         <a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" class="item-link" target="_blank" rel="noopener">详情</a>
                     </div>
                     <p class="news-summary"><small>techcrunch.com · 2026-12-15</small></p>
-                    <p class="news-summary">TechCrunch 报道称，英伟达正暂停数款 AI 芯片向中国出货，尽管现行美国出口管制在技术上允许销售；目前仍属媒体报道，原因与持续时间未明。</p>
-                    <div class="item-tags"><span class="tag">#英伟达</span> <span class="tag">#中国</span> <span class="tag">#AI芯片</span> <span class="tag">#出口管制</span></div>
+                    <p class="news-summary">TechCrunch 援引报道称，英伟达暂停部分 AI 芯片向中国发货，尽管现行美国出口管制在技术上允许销售。原因与持续时间未明，需以后续说明为准。</p>
+                    <div class="item-tags"><span class="tag">#Nvidia</span> <span class="tag">#AI芯片</span> <span class="tag">#中国</span> <span class="tag">#出口管制</span></div>
                 </article>
 
                 <article class="news-card">
                     <div class="news-card-header">
-                        <h3 class="news-title">英国 CMA 要求 WhatsApp 允许其他 AI Agent 接入</h3>
+                        <h3 class="news-title">英国 CMA 要求 WhatsApp 在调查期间允许第三方 AI Agent</h3>
                         <a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/" class="item-link" target="_blank" rel="noopener">详情</a>
                     </div>
                     <p class="news-summary"><small>techcrunch.com · 2026-12-15</small></p>
-                    <p class="news-summary">英国 CMA 在 Meta 屏蔽 Instinct 后，要求其在调查继续期间允许竞争对手 Agent 进入 WhatsApp；该要求直接关系平台能否排他控制 AI Agent 分发。</p>
+                    <p class="news-summary">在 WhatsApp 封锁 Instinct 后，英国 CMA 要求 Meta 于调查继续期间允许 rival agents 接入。该干预凸显平台入口与 AI Agent 竞争已成为监管关注点。</p>
                     <div class="item-tags"><span class="tag">#英国CMA</span> <span class="tag">#Meta</span> <span class="tag">#WhatsApp</span> <span class="tag">#Instinct</span></div>
                 </article>
 
@@ -251,7 +251,7 @@
 
 
         <footer class="keywords-footer">
-            <p>#关键词: OpenAI | GitHub Copilot | Skydive | AI Agent | Gemini Agent | 英伟达 | Diffusers.js | Ash | Phonon | WhatsApp</p>
+            <p>#关键词: AI Agent | Gemini Decision 2 | OpenAI Skydive | GitHub Copilot | Gemini Agent | Diffusers.js | Codex | Nvidia | 英国 CMA | Perplexity</p>
         </footer>
 
         </main>
